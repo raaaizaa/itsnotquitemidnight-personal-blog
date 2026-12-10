@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-import ImagePlaceholder from '../../public/meta-image-formatted.png';
+import ImagePlaceholder from '../../../public/meta-image-formatted.png';
 
-import './globals.css';
+import '../globals.css';
 
 export const metadata: Metadata = {
   title: `It's not quite midnight`,
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default function MainLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;

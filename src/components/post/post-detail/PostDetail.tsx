@@ -2,7 +2,7 @@
 import ClarityProvider from '@/components/shared/clarity/ClarityProvider';
 import type { PostDetailProps } from '@/types/post';
 import TextRenderer from '../text-renderer/TextRenderer';
-import NotFound from '@/app/not-found';
+import NotFound from '@/app/(main)/not-found';
 
 export default function PostDetail({ post }: { post: PostDetailProps | null }) {
   const { content, created_at, tag } = post || {};

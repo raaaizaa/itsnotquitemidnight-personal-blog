@@ -3,7 +3,7 @@ export async function getPosts() {
     'https://itsnotquitemidnight-backend.vercel.app/api/gists/posts'
   );
 
-  return response.json();
+  return response.json(); 
 }
 
 export async function getPostDetail(id: string) {

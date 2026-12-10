@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
         hostname: 'i.scdn.co',
       },
       { hostname: 'i.pinimg.com' },
+      { hostname: 'xyjiftkphbvdinmrpzaa.supabase.co' },
     ],
   },
 };
